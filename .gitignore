@@ -1,0 +1,34 @@
+# Operating system
+.DS_Store
+Thumbs.db
+.directory
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Compiled files
+*.o
+*.out
+*.class
+*.exe
+
+# Sensitive information
+.env
+.env.*
+*.pem
+*.key
+credentials/
+secrets/
+
+# Personal drafts
+private/
+drafts/
